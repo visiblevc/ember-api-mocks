@@ -2,14 +2,10 @@
   "solution": {
     "@visiblevc/ember-api-mocks": {
       "impact": "patch",
-      "oldVersion": "0.4.0",
-      "newVersion": "0.4.1",
+      "oldVersion": "0.4.1",
+      "newVersion": "0.4.2",
       "tagName": "latest",
       "constraints": [
-        {
-          "impact": "patch",
-          "reason": "Appears in changelog section :bug: Bug Fix"
-        },
         {
           "impact": "patch",
           "reason": "Appears in changelog section :house: Internal"
@@ -18,5 +14,5 @@
       "pkgJSONPath": "./package.json"
     }
   },
-  "description": "## Release (2026-11-25)\n\n* @visiblevc/ember-api-mocks 0.4.1 (patch)\n\n#### :bug: Bug Fix\n* `@visiblevc/ember-api-mocks`\n  * [#11](https://github.com/visiblevc/ember-api-mocks/pull/11) Read request bodies in Firefox ([@grayt0r](https://github.com/grayt0r))\n\n#### :house: Internal\n* `@visiblevc/ember-api-mocks`\n  * [#9](https://github.com/visiblevc/ember-api-mocks/pull/9) Attest npm provenance on release ([@whatthewhat](https://github.com/whatthewhat))\n\n#### Committers: 2\n- Mikhail Topolskiy ([@whatthewhat](https://github.com/whatthewhat))\n- Ross Grayton ([@grayt0r](https://github.com/grayt0r))\n"
+  "description": "## Release (2026-12-15)\n\n* @visiblevc/ember-api-mocks 0.4.2 (patch)\n\n#### :house: Internal\n* `@visiblevc/ember-api-mocks`\n  * [#12](https://github.com/visiblevc/ember-api-mocks/pull/12) Update cross-spawn and minimatch in the lockfile ([@whatthewhat](https://github.com/whatthewhat))\n\n#### Committers: 1\n- Mikhail Topolskiy ([@whatthewhat](https://github.com/whatthewhat))\n"
 }

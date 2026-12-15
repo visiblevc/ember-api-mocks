@@ -1,5 +1,16 @@
 # Changelog
 
+## Release (2026-12-15)
+
+* @visiblevc/ember-api-mocks 0.4.2 (patch)
+
+#### :house: Internal
+* `@visiblevc/ember-api-mocks`
+  * [#12](https://github.com/visiblevc/ember-api-mocks/pull/12) Update cross-spawn and minimatch in the lockfile ([@whatthewhat](https://github.com/whatthewhat))
+
+#### Committers: 1
+- Mikhail Topolskiy ([@whatthewhat](https://github.com/whatthewhat))
+
 ## Release (2026-11-25)
 
 * @visiblevc/ember-api-mocks 0.4.1 (patch)
