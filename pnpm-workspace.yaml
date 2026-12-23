@@ -10,3 +10,10 @@ autoInstallPeers: false
 # we want true isolation,
 # if a dependency is not declared, we want an error
 resolvePeersFromWorkspaceRoot: false
+
+# Patched versions for our own CI only: several build tools still pin majors of
+# glob and minimatch that will not get a fix. Overrides do not reach consumers.
+# Drop these once testem, quick-temp and babel-plugin-module-resolver move on.
+overrides:
+  'glob@>=9.0.0 <14.0.6': ^14.0.6
+  'minimatch@>=7.4.0 <11.0.8': ^11.0.8
